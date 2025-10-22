@@ -1,68 +1,80 @@
-🚴 Bike Sales Dashboard - Excel
+# 🚴 Bike Sales Dashboard - Excel
+
+![GitHub Repo stars](https://img.shields.io/github/stars/AyushJaggii/PortfolioProjects_DataAnalysis?style=social) 
+![GitHub forks](https://img.shields.io/github/forks/AyushJaggii/PortfolioProjects_DataAnalysis?style=social) 
+![GitHub license](https://img.shields.io/github/license/AyushJaggii/PortfolioProjects_DataAnalysis)
+
+A **dynamic Excel dashboard** that provides actionable insights into bike sales, helping businesses track revenue, product performance, and customer trends—all in one interactive interface.
+
+---
+
+## 🌟 Features
+
+- 🎯 **Interactive Sales Dashboard** – Pivot tables, charts, slicers, and timelines for easy exploration  
+- 💹 **Revenue Analysis** – Track sales growth, top products, and revenue contribution  
+- 🚲 **Product Insights** – Identify best-selling bikes and categories  
+- 🌍 **Regional Performance** – Compare sales across cities or regions  
+- 🛠️ **User-Friendly & Customizable** – Easily update data to refresh insights instantly  
+
+---
+
+## 🛠️ Tools & Technologies
+
+- Microsoft Excel (2016+)  
+- Pivot Tables & Pivot Charts  
+- Slicers & Timelines for interactivity  
+- Conditional Formatting & Formulas for data insights  
+
+---
+
+## 📂 Project Structure
 
 
+---
 
+## 💡 How to Use
 
+1. Open **Bike Sales Dashboard - Excel.xlsx** in Excel.  
+2. Go to the **Dashboard** sheet.  
+3. Use **slicers and filters** to explore sales by region, category, or time period.  
+4. Observe **key metrics**, trends, and top-selling products.  
 
+---
 
-An interactive Excel dashboard to visualize and analyze bike sales data with ease. Track sales trends, product performance, and regional insights—all in one place.
+## 📈 Dashboard Preview
 
-🌟 Features
+![Dashboard Preview](https://raw.githubusercontent.com/AyushJaggii/PortfolioProjects_DataAnalysis/main/screenshots/dashboard_preview.png)
 
-📊 Interactive Pivot Tables & Charts – Explore sales by region, product, or time period.
+*(Replace with your actual screenshot or GIF for better impact)*
 
-💰 Revenue & Sales Analysis – Monitor top-performing products and growth trends.
+---
 
-🌍 Regional Insights – Compare sales across different regions.
+## 🔍 Key Insights You Can Gain
 
-🛠️ Easy to Use – Filters, slicers, and timelines for dynamic interaction.
+- 📅 Sales trends by month, quarter, and year  
+- 🚲 Top-selling bike models and categories  
+- 🌎 Regional sales comparison  
+- 💰 Revenue breakdown by product & region  
+- 📊 Performance metrics in a visually intuitive dashboard  
 
-🔄 Customizable – Add new data to instantly update insights.
+---
 
-🛠️ Tools Used
+## 💎 Why This Project?
 
-Excel 2016+
+- Demonstrates **advanced Excel & data analysis skills**  
+- Shows ability to **transform raw data into actionable insights**  
+- Highlights understanding of **business KPIs & performance metrics**  
+- Perfect portfolio project for **data analysis, business analytics, and Excel dashboards**  
 
-Pivot Tables & Pivot Charts
+---
 
-Slicers & Timelines
+## 📝 License
 
-Conditional Formatting
+This project is **open-source** and licensed under the [MIT License](https://opensource.org/licenses/MIT).  
 
-📁 Project Structure
-Bike Sales Dashboard - Excel.xlsx   # Main dashboard file
+---
 
+### ⚡ Pro Tip
 
-Dashboard Sheet: Interactive visualizations & KPIs
+Add a **short GIF of your dashboard interactivity** (like filtering by region or category) to make your GitHub repo visually engaging. It instantly grabs recruiters’ attention!
 
-Data Sheet: Raw sales data and calculations
-
-💡 How to Use
-
-Open Bike Sales Dashboard - Excel.xlsx in Excel.
-
-Go to the Dashboard sheet.
-
-Use slicers and filters to analyze sales by region, category, or time.
-
-Identify top-selling products and monitor sales trends.
-
-🎯 Key Insights
-
-📅 Monthly, quarterly, and yearly sales trends
-
-🚲 Top-selling bike models and categories
-
-🌎 Regional sales comparisons
-
-💸 Revenue contributions per product and region
-
-🔥 Why This Project?
-
-Demonstrates data analysis skills using Excel
-
-Showcases ability to build interactive dashboards
-
-Highlights understanding of business KPIs & metrics
-
-Provides clear visual insights for decision-making
