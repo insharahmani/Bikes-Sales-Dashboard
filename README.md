@@ -1,9 +1,5 @@
 # 🚴 Bike Sales Dashboard - Excel
 
-![GitHub Repo stars](https://img.shields.io/github/stars/AyushJaggii/PortfolioProjects_DataAnalysis?style=social) 
-![GitHub forks](https://img.shields.io/github/forks/AyushJaggii/PortfolioProjects_DataAnalysis?style=social) 
-![GitHub license](https://img.shields.io/github/license/AyushJaggii/PortfolioProjects_DataAnalysis)
-
 A **dynamic Excel dashboard** that provides actionable insights into bike sales, helping businesses track revenue, product performance, and customer trends—all in one interactive interface.
 
 ---
@@ -20,7 +16,7 @@ A **dynamic Excel dashboard** that provides actionable insights into bike sales,
 
 ## 🛠️ Tools & Technologies
 
-- Microsoft Excel (2016+)  
+- Microsoft Excel   
 - Pivot Tables & Pivot Charts  
 - Slicers & Timelines for interactivity  
 - Conditional Formatting & Formulas for data insights  
@@ -41,11 +37,6 @@ A **dynamic Excel dashboard** that provides actionable insights into bike sales,
 
 ---
 
-## 📈 Dashboard Preview
-
-![Dashboard Preview](https://raw.githubusercontent.com/AyushJaggii/PortfolioProjects_DataAnalysis/main/screenshots/dashboard_preview.png)
-
-*(Replace with your actual screenshot or GIF for better impact)*
 
 ---
 
@@ -68,13 +59,4 @@ A **dynamic Excel dashboard** that provides actionable insights into bike sales,
 
 ---
 
-## 📝 License
-
-This project is **open-source** and licensed under the [MIT License](https://opensource.org/licenses/MIT).  
-
----
-
-### ⚡ Pro Tip
-
-Add a **short GIF of your dashboard interactivity** (like filtering by region or category) to make your GitHub repo visually engaging. It instantly grabs recruiters’ attention!
 
